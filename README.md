@@ -6,3 +6,6 @@
 ## Day 2
 - origin is the nickname of my GitHub remote
 - git push uploads commits, -u links my branch to origin/main
+
+## Day 3
+- git clone copies a repo, fetch downloas without merging ,pull+ merge
