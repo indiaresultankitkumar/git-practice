@@ -9,3 +9,6 @@
 
 ## Day 3
 - git clone copies a repo, fetch downloas without merging ,pull+ merge
+
+## Day 4
+-A Branch is a seperate line of work
