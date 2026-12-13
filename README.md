@@ -12,3 +12,4 @@
 
 ## Day 4
 -A Branch is a seperate line of work
+-Merging join two lines of work
