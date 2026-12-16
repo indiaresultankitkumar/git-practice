@@ -27,3 +27,7 @@
 
 ## Git Clone
 - git clone URL: download a repository
+
+## Git Branch
+- git branch: list branches
+- git branch name: create a branch
