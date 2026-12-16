@@ -14,3 +14,9 @@
 ## Branches
 - git switch -c name: create and switch
 - git merge name: bring that branch into the one I'm on
+
+## Undo
+- git restore file: throws away my edits (cannot be undone)
+- git restore --staged file: unstages but keeps edits
+- git commit --amend: fixes the last commit (only before pushing)
+- git revert ID: makes a new commit that cancels an old one
