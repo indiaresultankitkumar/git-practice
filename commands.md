@@ -43,3 +43,7 @@
 ## Git Stash
 - git stash: save temporary changes
 - git stash pop: restore changes
+
+## Git Rebase
+- git rebase main: reapply commits on main
+- git rebase --abort: cancel rebase
