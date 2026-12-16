@@ -35,3 +35,7 @@
 ## Git Switch
 - git switch main: switch to main branch
 - git switch -c feature: create and switch branch
+
+## Git Merge
+- git merge branch: merge another branch
+- git merge --abort: cancel merge
