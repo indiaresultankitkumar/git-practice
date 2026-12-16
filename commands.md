@@ -55,3 +55,7 @@
 ## Git Fetch
 - git fetch: download remote updates
 - git fetch --all: fetch all remotes
+
+## Git Pull
+- git pull: fetch and integrate changes
+- git pull --rebase: pull with rebase
