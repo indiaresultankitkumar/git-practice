@@ -31,3 +31,7 @@
 ## Git Branch
 - git branch: list branches
 - git branch name: create a branch
+
+## Git Switch
+- git switch main: switch to main branch
+- git switch -c feature: create and switch branch
