@@ -51,3 +51,7 @@
 ## Git Tag
 - git tag: list tags
 - git tag v1.0: create a tag
+
+## Git Fetch
+- git fetch: download remote updates
+- git fetch --all: fetch all remotes
