@@ -47,3 +47,7 @@
 ## Git Rebase
 - git rebase main: reapply commits on main
 - git rebase --abort: cancel rebase
+
+## Git Tag
+- git tag: list tags
+- git tag v1.0: create a tag
