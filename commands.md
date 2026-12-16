@@ -59,3 +59,7 @@
 ## Git Pull
 - git pull: fetch and integrate changes
 - git pull --rebase: pull with rebase
+
+## Git Cherry Pick
+- git cherry-pick ID: apply a specific commit
+- git cherry-pick --abort: cancel cherry-pick
