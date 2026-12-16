@@ -13,3 +13,7 @@
 ## Day 4
 -A Branch is a seperate line of work
 -Merging join two lines of work
+
+## Day 5
+-A Pull Request asks to merge my branch into main
+- PRs live on GitHub, git pull is a different thing
