@@ -20,3 +20,7 @@
 - git restore --staged file: unstages but keeps edits
 - git commit --amend: fixes the last commit (only before pushing)
 - git revert ID: makes a new commit that cancels an old one
+## Git Stash
+- git stash: temporarily save changes
+- git stash list: show saved stashes
+- git stash pop: restore latest stash
