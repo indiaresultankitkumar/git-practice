@@ -39,3 +39,7 @@
 ## Git Merge
 - git merge branch: merge another branch
 - git merge --abort: cancel merge
+
+## Git Stash
+- git stash: save temporary changes
+- git stash pop: restore changes
