@@ -24,3 +24,6 @@
 - git stash: temporarily save changes
 - git stash list: show saved stashes
 - git stash pop: restore latest stash
+
+## Git Clone
+- git clone URL: download a repository
